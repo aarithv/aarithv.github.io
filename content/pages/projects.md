@@ -13,4 +13,4 @@ statusTitle: Write-ups in progress
 statusText: Check back soon for real builds with links and details.
 ---
 
-Things I've built end to end.
+Fun side projects.
