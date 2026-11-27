@@ -7,4 +7,8 @@ description: "Research Assistant through the Leadership Alliance SR-EIP at Brown
 links:
   - label: "Poster — Visualizing an Internal Gravity Model Through Dynamic Occlusion"
     url: "https://docs.google.com/presentation/d/143FmKw6_GM4zYWohlxoquO7C_SW0CNxEDLBK-ILSPbs/edit?usp=sharing"
+
+  - label: "Poster - Tracking Invisible Targets"
+    url: "https://docs.google.com/presentation/d/1H1Pu8EAY-wBGvjHNeCcC7g7xIR9ZKWhg2MPoPCtkd3w/edit?usp=sharing"
+  
 ---
