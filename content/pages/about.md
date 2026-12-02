@@ -11,6 +11,8 @@ headshot:
 readout:
   - key: Field
     value: "BS, Cognitive Science (Computation Track) & Neuroscience, University of Michigan Ann Arbor · LSA Honors · May 2029"
+  - key: Minors
+    value: "Computer Science · Electrical Engineering"
   - key: Aim
     value: MD/PhD in Psychiatry and Computational Neuroscience
   - key: Lab
